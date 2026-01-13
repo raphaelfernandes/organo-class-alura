@@ -1,4 +1,5 @@
 .colaborador {
+    position: relative;
     width: 280px;
 }
 
@@ -35,4 +36,14 @@
     line-height: 22px;
     color: #222222;
     padding: 0 16px;
+}
+
+.colaborador .deletar {
+    position: absolute;
+    right: -10px;
+    top: -10px;
+}
+
+.favoritar {
+    margin-top: 20px;
 }

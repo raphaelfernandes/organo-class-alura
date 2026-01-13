@@ -10,7 +10,7 @@ const ListaSuspensa = (props) => {
                 onChange={evento => props.aoAlterado(evento.target.value)}
             >
                 {props.itens.map(item => {
-                    return <option key={item.nome} >{item.nome}</option>
+                    return <option key={item.id} >{item.nome}</option>
                 })}
             </select>
         </div>
